@@ -1,5 +1,5 @@
 **Contributing to the documentation projects**
-- _Placeholder_
+- [Documentation Contribution Guide](Documentation-Contribution-Guide)
 
 **Updating legacy .rst docs**
 - [Converting .rst docs to .md](Converting-.rst-docs-to-.md)
