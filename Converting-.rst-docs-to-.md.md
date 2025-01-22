@@ -74,7 +74,6 @@ Instead of initializing Mkdocs from scratch, we're going to just copy files over
     - `./.editorconfig`
     - `./.gitignore`
     - `./.mkdocs.yml`
-    - `./Conversion Process.md`
 2. Update anything related to "After Effects Scripting Guide" and make it relevant for this repo
     - `./docs/index.md`
     - `./.mkdocs.yml`
