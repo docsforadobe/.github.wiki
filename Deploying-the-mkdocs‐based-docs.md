@@ -5,6 +5,12 @@ Once a conversion-branch PR has been approved & merged into the main repo, it's 
 
 Once the PR has been merged in, the automated build process (from `.\github\workflows\ci.yml`) should run, generating a new branch `gh-pages`. This is the branch we'll use to generate the hosted page via Github Pages.
 
+## Changes in the Repo
+
+1. Update the `./docs/CNAME` file to reflect the new custom domain (ie `ae-scripting.docsforadobe.dev` -> `ai-scripting.docsforadobe.dev`) & ensure this change is committed & pushed
+    - If this isn't committed to the main branch, then every push to the repo (and CI action) will remove this file and lose the custom domain. See [this gh-pages issue](https://github.com/tschaub/gh-pages/issues/236).
+
+
 ## Changes on Github
 
 1. From the Github repo, set up Pages & have it use this new branch.
@@ -12,9 +18,8 @@ Once the PR has been merged in, the automated build process (from `.\github\work
     - `Deploy from a Branch` > Choose the named branch above
     - For folder, choose "/ (root)"
 2. Set up the custom domain (`xx.docsforadobe.dev`)
+    - This _may_ already be defined by the above CNAME file, but check here just in case.
     - Enable "Enforce HTTPs"
-3. In the main repo branch, add a `CNAME` file containing solely the custom domain specified above
-    - If this isn't committed to the main branch, then every push to the repo (and CI action) will remove this file and lose the custom domain. See [this gh-pages issue](https://github.com/tschaub/gh-pages/issues/236).
 
 ## Changes on web host
 
