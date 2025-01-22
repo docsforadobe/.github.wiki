@@ -199,21 +199,10 @@ Now that we've got a full suite of .md files, we can remove some old cruft:
 
 ---
 
-## 6. Deploy
+## 6. Open a PR!
 
-Note that the after the first step, the remaining tasks are restricted to org admins.
+Once the above steps are complete, it's time to open a PR for review!
 
-1. Push your work up to the target repo
-   - The automated build process (from `.\github\workflows\ci.yml`) should run, generating a new branch `gh-pages`
-2. From the Github repo, set up Pages & have it use this new branch.
-    - `Settings` > `Pages` > Enable Pages
-    - `Deploy from a Branch` > Choose the named branch above
-    - For folder, choose "/ (root)"
-3. Set up the custom domain (`xx.docsforadobe.dev`)
-   - Enable "Enforce HTTPs"
-4. In the domain registrar / web host, enable DNS-only hosting for this domain
-5. Add a CNAME record pointing to `docsforadobe.github.io`
-6. Apply for an SSL cert
-7. Remove the legacy docs from readthedocs.io
-8. Remove any readthedocs.io hooks from the Github repo
-9. Set up branch permissions to require PRs to the main branch
+Open a new Pull Request for merging the `change/mkdocs` branch into the main branch of the repo.
+
+Once reviewed & accepted by an org admin, your converted docs will be pushed into main repo and it'll be time for an org admin to [Deploy the docs](wiki/Deploying-the-mkdocs‐based-docs)!
