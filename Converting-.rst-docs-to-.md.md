@@ -205,4 +205,4 @@ Once the above steps are complete, it's time to open a PR for review!
 
 Open a new Pull Request for merging the `change/mkdocs` branch into the main branch of the repo.
 
-Once reviewed & accepted by an org admin, your converted docs will be pushed into main repo and it'll be time for an org admin to [Deploy the docs](wiki/Deploying-the-mkdocs‐based-docs)!
+Once reviewed & accepted by an org admin, your converted docs will be pushed into main repo and it'll be time for an org admin to [Deploy the docs](Deploying-the-mkdocs‐based-docs)!
