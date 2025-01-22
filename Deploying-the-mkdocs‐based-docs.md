@@ -3,6 +3,8 @@
 
 Once a conversion-branch PR has been approved & merged into the main repo, it's time to deploy the new docs.
 
+Once the PR has been merged in, the automated build process (from `.\github\workflows\ci.yml`) should run, generating a new branch `gh-pages`. This is the branch we'll use to generate the hosted page via Github Pages.
+
 1. From the Github repo, set up Pages & have it use this new branch.
     - `Settings` > `Pages` > Enable Pages
     - `Deploy from a Branch` > Choose the named branch above
