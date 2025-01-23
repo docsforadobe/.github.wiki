@@ -41,8 +41,9 @@ Once the work is done, submit a PR to merge it into the main branch.
     mkdocs
     mkdocs-material
     mkdocs-git-revision-date-localized-plugin
+    mkdocs-print-site-plugin
     ```
-2. Install `mkdocs`, `mkdocs-material` (the theme), and any required plugins:
+2. Install the above requirements via `pip`:
     ```sh
     pip install -r requirements.txt
     ```
